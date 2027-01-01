@@ -386,7 +386,11 @@
     else if (parts[0] === 'lesson' && parts[1]) { var r = lessonById(parts[1]); html = viewLesson(parts[1]); if (r) title = r.lesson.title + ' · ' + title; }
     else if (parts[0] === 'exam') {
       if (parts[1] === 'pick' || !parts[1]) { html = viewPickExam(); title = 'امتحان سريع · ' + title; }
-      else { quiz = null; buildQuiz(parts.slice(1).join('/')); html = viewQuiz(); title = 'امتحان · ' + title; }
+      else {
+        var scope = parts.slice(1).join('/');
+        if (!quiz || quiz.scope !== scope) { quiz = null; buildQuiz(scope); }
+        html = viewQuiz(); title = 'امتحان · ' + title;
+      }
     }
     else if (parts[0] === 'report') { html = viewReport(); title = 'تقرير ولي الأمر · ' + title; }
     else if (parts[0] === 'account') { html = viewAccount(); title = 'حسابي · ' + title; }
