@@ -292,3 +292,6 @@ table.tbl th{color:var(--txt-3);font-weight:700;font-size:.78rem}
   .stat b,.report-name,.hero h1 span{color:#111}
   a{color:#111}
 }
+
+.brand-mark img{display:none}
+.brand-mark::after{content:"ع";font-weight:900;font-size:19px;line-height:1;padding-bottom:2px}
