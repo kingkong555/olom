@@ -1,4 +1,4 @@
-const CACHE = 'olom-v1.0.0';
+const CACHE = 'olom-v1.0.1';
 const ASSETS = [
   './', './index.html', './app.css', './app.js', './data.js',
   './manifest.webmanifest', './icon-192.png', './icon-512.png', './favicon-32.png'
