@@ -53,7 +53,7 @@ button{font-family:inherit;font-size:inherit;cursor:pointer}
   display:flex;align-items:center;gap:.6rem;
 }
 .brand{display:flex;align-items:center;gap:.6rem;color:var(--txt)}
-.brand-mark{display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.brand-mark{display:flex;align-items:center;justify-content:center;flex:0 0 auto;width:38px;height:38px;border-radius:50%;border:1.5px solid #e2be63;color:#e2be63;font-weight:900;font-size:19px;line-height:1;padding-bottom:2px}
 .brand-txt{display:flex;flex-direction:column;line-height:1.25}
 .brand-name{font-weight:900;font-size:1.02rem;letter-spacing:.1px}
 .brand-sub{font-size:.72rem;color:var(--gold);font-weight:600}
